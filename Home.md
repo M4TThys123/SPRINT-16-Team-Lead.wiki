@@ -1,5 +1,5 @@
 Welkom bij de Don't Repeat Yourself Team Lead wiki!
 
-Hier
+Navigeer hier
 ![Standup & Wrapup]()
 ![]()
