@@ -1,0 +1,5 @@
+### 🧭 Navigeer
+* [🎧 Sprint 14](https://github.com/M4TThys123/SPRINT-16-Team-Lead/wiki/%F0%9F%8E%A7-Sprint-14)
+* [🌐 Sprint 15](https://github.com/M4TThys123/SPRINT-16-Team-Lead/wiki/%F0%9F%8C%90-Sprint-15)
+* [🔁 Sprint 16](https://github.com/M4TThys123/SPRINT-16-Team-Lead/wiki/%F0%9F%94%81-Sprint-16)
+* [📄 Sprint 17](https://github.com/M4TThys123/SPRINT-16-Team-Lead/wiki/%F0%9F%93%84-Sprint-17)
