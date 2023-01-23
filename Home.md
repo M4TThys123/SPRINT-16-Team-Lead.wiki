@@ -1,7 +1,7 @@
 # Welkom bij de Team Lead wiki!
 In deze wiki vind je de documentatie van de Team Lead deeltaak. 
 
-**Opdrachtgever**: Buurtcampus-Oost <br>
+**Opdrachtgever**: [Buurtcampus-Oost](https://www.google.com/search?client=firefox-b-d&q=Buurtcampus-Oost+) <br>
 **Teamleads**: ![Matthijs Blauw](https://github.com/M4TThys123) & ![Daan Krover](https://github.com/DaanKorver)
 
 
