@@ -24,4 +24,4 @@ Week 3 was ik afwezig persoonlijke omstandigheden. Lees hierover meer in
 # Sprint review
 
 
-* [🌐 Sprint 15](https://github.com/M4TThys123/SPRINT-16-Team-Lead/wiki/%F0%9F%8C%90-Sprint-15)
+[🌐 Sprint 15](https://github.com/M4TThys123/SPRINT-16-Team-Lead/wiki/%F0%9F%8C%90-Sprint-15)
