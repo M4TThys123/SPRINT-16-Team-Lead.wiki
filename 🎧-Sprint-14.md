@@ -1,0 +1,25 @@
+In deze sprint kregen we uitleg over de 'Team-Lead' deeltaak.
+De planning van de Team-Lead ziet er als volgt uit.
+
+Ma: stand-up per squad, werkverdeling
+Wo: stand-up per squad, checken of alles lukt
+VR: stand-up per squad, issues inschieten
+
+
+# Stand-ups
+### Woensdag 28/09
+De eerste standup (spannend!). Tijdens de eerste standup ging  ik kijken hoe de teams er voor staan. Daarnaast wilde ik informeren of ze nog hulp nodig hebben. Tenslotte wil ik kijken wat zij van de opdracht vinden.
+
+Ik had de tip gegeven aan de studenten op gebruik te maken van een project board, een eental van hun had dit al gedaan. Er was een miscommunicatie tussen de opdrachtgever en de studenten, maar de studenten hadden dit zelf al opgelost via Joost.
+
+### Vrijdag 30/09
+Tijdens deze standup heb ik samen met Daan, issues ingeschoten op de repo's van de studenten. Dit hebben we klassikaal gedaan waarbij ik via aan laptop door de repo heen ging en wij samen een code review gaven. Hier onder zie je een van de issues die we hebben ingeschoten samen.
+![afbeelding](https://user-images.githubusercontent.com/70703948/214022532-966c7762-b5eb-4c15-8b1e-8a4dd090eca9.png)
+
+### Maandag 03/10
+Ten op zicht van vrijdag is er weinig verander. Niemand van de studenten is verder gaan werken in het weekend. Deze standup hebben we de tijd genomen voor een werkverdeling.
+
+## Week 3
+Week 3 was ik afwezig persoonlijke omstandigheden. Lees hierover meer in 
+# Sprint review
+
