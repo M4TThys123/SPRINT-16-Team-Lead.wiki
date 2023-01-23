@@ -1,5 +1,7 @@
-Welkom bij de Don't Repeat Yourself Team Lead wiki!
+# Welkom bij de Team Lead wiki!
+In deze wiki vind je de documentatie van de Team Lead deeltaak. 
 
-Navigeer hier
-![Standup & Wrapup]()
-![]()
+🧭 Navigeer door deze wiki heen.
+* [Sprint 14]()
+* [Sprint 14]()
+* [Sprint 14]()
