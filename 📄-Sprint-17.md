@@ -2,6 +2,7 @@
 De standups van deze sprint zijn gewoon doorgegaan, de opdrachtgever is het zelfde, de studenten snappen al goed hoe het is om voor ee n opdrachtgever te werken. Deze sprint merk ik echt dat de studenten de teamlead minder en minder nodig hebben. Daarom hadden we ervoor gekozen om max 2 x per week een stand up te doen. 
 
 # Design review
+Dit was de laatste presentatie van de buurtcampus ik heb super goede resultaten gezien! 
 
 # Hygraph
 <img width="207" alt="Schermafbeelding 2023-01-24 om 09 27 37" src="https://user-images.githubusercontent.com/70703948/214244162-d856f995-7d0f-4540-b6a3-75d01e19d9c8.png">
